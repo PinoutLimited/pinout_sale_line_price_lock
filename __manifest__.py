@@ -3,7 +3,7 @@
     "summary": "Lock manually edited unit prices on sales order lines",
     "version": "17.0.1.0.0",
     "category": "Sales",
-    "author": "Pinout LTD",
+    "author": "Pinout Limited",
     "license": "Other OSI approved licence", # Apache-2.0
     "depends": ["sale"],
     "data": [
